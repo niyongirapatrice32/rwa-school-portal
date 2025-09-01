@@ -1,0 +1,145 @@
+{
+  "Kigali": {
+    "Gasabo": {
+      "Bumbogo": ["Bumbogo", "Gahanga", "Gatsugi", "Jari", "Kabuga", "Kanombe", "Karama", "Kimihurura", "Kinyinya", "Ndera", "Nduba", "Rusororo", "Sahera", "Sonatube"],
+      "Gatsata": ["Cyimuli", "Gatsata", "Gikondo", "Gisozi", "Kabuga", "Kamajaga", "Karama", "Kigali", "Mageragere", "Muhima", "Remera", "Saliha"],
+      "Jali": ["Buhoro", "Gicaca", "Jali", "Kabuga", "Kabugari", "Kabuye", "Kagarama", "Karangazi", "Kigarama", "Nkondo", "Nyamirambo", "Rugunga"],
+      "Kacyiru": ["Gikondo", "Kacyiru", "Kigali", "Kimisagara", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Kinyinya": ["Bumbogo", "Gatsugi", "Gicaca", "Gisozi", "Jali", "Kabuga", "Kabuye", "Kagarama", "Karama", "Kimihurura", "Kinyinya", "Ndera", "Nduba", "Rusororo", "Sahera", "Sonatube"],
+      "Ndera": ["Bumbogo", "Gatsugi", "Gicaca", "Gisozi", "Jali", "Kabuga", "Kabuye", "Kagarama", "Karama", "Kimihurura", "Kinyinya", "Ndera", "Nduba", "Rusororo", "Sahera", "Sonatube"],
+      "Nyarutarama": ["Gikondo", "Gisozi", "Kabuga", "Kabuye", "Kagarama", "Karama", "Kimihurura", "Kinyinya", "Ndera", "Nduba", "Nyarutarama", "Rusororo", "Sahera", "Sonatube"],
+      "Rusororo": ["Bumbogo", "Gatsugi", "Gicaca", "Gisozi", "Jali", "Kabuga", "Kabuye", "Kagarama", "Karama", "Kimihurura", "Kinyinya", "Ndera", "Nduba", "Rusororo", "Sahera", "Sonatube"]
+    },
+    "Kicukiro": {
+      "Gahanga": ["Gahanga", "Gikaka", "Kagarama", "Kigarama", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Kicukiro": ["Gahanga", "Gikaka", "Kagarama", "Kigarama", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Mageragere": ["Gahanga", "Gikaka", "Kagarama", "Kigarama", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Masaka": ["Gahanga", "Gikaka", "Kagarama", "Kigarama", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Nyarugenge": ["Gahanga", "Gikaka", "Kagarama", "Kigarama", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"]
+    },
+    "Nyarugenge": {
+      "Gitega": ["Gitega", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Kanyinya": ["Gitega", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Kigali": ["Gitega", "Kanyinya", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Mageragere": ["Gitega", "Kanyinya", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Nyarugenge": ["Gitega", "Kanyinya", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"],
+      "Rwezamenyo": ["Gitega", "Kanyinya", "Kigali", "Mageragere", "Muganza", "Nyamirambo", "Rwezamenyo"]
+    }
+  },
+  "Northern Province": {
+    "Burera": {
+      "Bigogwe": ["Bigogwe", "Bukinanyana", "Bushoki", "Cunyu", "Gacaca", "Gaciro", "Gashishima", "Kabaya", "Kagano", "Kagarama", "Kigoma", "Murambi", "Nyange", "Rushaki", "Shimbi", "Tumba"],
+      "Gicumbi": ["Gicumbi", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"]
+    },
+    "Gicumbi": {
+      "Bukinanyana": ["Bukinanyana", "Bushoki", "Cunyu", "Gacaca", "Gaciro", "Gashishima", "Kabaya", "Kagano", "Kagarama", "Kigoma", "Murambi", "Nyange", "Rushaki", "Shimbi", "Tumba"],
+      "Kageyo": ["Gicumbi", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"]
+    },
+    "Gakenke": {
+      "Bukure": ["Bukure", "Burega", "Bushake", "Cyuha", "Gicaca", "Gicumbi", "Gihembe", "Kabaya", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Burega": ["Bukure", "Burega", "Bushake", "Cyuha", "Gicaca", "Gicumbi", "Gihembe", "Kabaya", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"]
+    },
+    "Musanze": {
+      "Busogo": ["Busogo", "Cyuha", "Gacaca", "Gaciro", "Gashishima", "Kabaya", "Kagarama", "Kigoma", "Murambi", "Nyange", "Rushaki", "Shimbi", "Tumba"],
+      "Cyuha": ["Busogo", "Cyuha", "Gacaca", "Gaciro", "Gashishima", "Kabaya", "Kagarama", "Kigoma", "Murambi", "Nyange", "Rushaki", "Shimbi", "Tumba"]
+    },
+    "Rulindo": {
+      "Bungwe": ["Bungwe", "Cyinzuzi", "Gacaca", "Gashari", "Gicaca", "Gicumbi", "Gihembe", "Kabaya", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Cyinzuzi": ["Bungwe", "Cyinzuzi", "Gacaca", "Gashari", "Gicaca", "Gicumbi", "Gihembe", "Kabaya", "Kageyo", "Karambi", "Kinihira", "Kivuye", "Mataba", "Mubuga", "Mugango", "Muhororo", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"]
+    }
+  },
+  "Southern Province": {
+    "Gisagara": {
+      "Ntabona": ["Ntabona", "Ntyazo", "Rukeri", "Shyira", "Tumba"],
+      "Nyamirama": ["Nyamirama", "Rwinkwavu", "Tumba"]
+    },
+    "Huye": {
+      "Kabeho": ["Kabeho", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Ngoma": ["Ngoma", "Rukomo", "Rwaza"]
+    },
+    "Kamonyi": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    },
+    "Muhanga": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    },
+    "Nyamagabe": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    },
+    "Nyaruguru": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    },
+    "Nyanza": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    },
+    "Ruhango": {
+      "Kabuga": ["Kabuga", "Karama", "Kigoma", "Muganza", "Mukarange", "Mukarukuru", "Murambi", "Murundi", "Mushongi", "Nyamiyaga", "Nyundo", "Rukomo", "Rwaza"],
+      "Munini": ["Munini", "Rukomo", "Rwaza"]
+    }
+  },
+  "Eastern Province": {
+    "Bugesera": {
+      "Mayange": ["Mayange", "Rukara", "Rwempasha", "Tumba"],
+      "Ngeruka": ["Ngeruka", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Gatsibo": {
+      "Gatsibo": ["Gatsibo", "Rukara", "Rwempasha", "Tumba"],
+      "Rwimiyaga": ["Rwimiyaga", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Kayonza": {
+      "Gatobo": ["Gatobo", "Rukara", "Rwempasha", "Tumba"],
+      "Kiziba": ["Kiziba", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Kirehe": {
+      "Bukura": ["Bukura", "Rukara", "Rwempasha", "Tumba"],
+      "Kirehe": ["Kirehe", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Ngoma": {
+      "Gashanda": ["Gashanda", "Rukara", "Rwempasha", "Tumba"],
+      "Kibungo": ["Kibungo", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Nyagatare": {
+      "Bukure": ["Bukure", "Rukara", "Rwempasha", "Tumba"],
+      "Kiyombe": ["Kiyombe", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Rwamagana": {
+      "Gishari": ["Gishari", "Rukara", "Rwempasha", "Tumba"],
+      "Kabare": ["Kabare", "Rukara", "Rwempasha", "Tumba"]
+    }
+  },
+  "Western Province": {
+    "Karongi": {
+      "Muganza": ["Muganza", "Rukara", "Rwempasha", "Tumba"],
+      "Nkanka": ["Nkanka", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Ngororero": {
+      "Bweramana": ["Bweramana", "Rukara", "Rwempasha", "Tumba"],
+      "Kinihira": ["Kinihira", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Nyabihu": {
+      "Bwira": ["Bwira", "Rukara", "Rwempasha", "Tumba"],
+      "Gashyamba": ["Gashyamba", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Nyamasheke": {
+      "Bwishyura": ["Bwishyura", "Rukara", "Rwempasha", "Tumba"],
+      "Kabare": ["Kabare", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Rubavu": {
+      "Gisenyi": ["Gisenyi", "Rukara", "Rwempasha", "Tumba"],
+      "Kanama": ["Kanama", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Rutsiro": {
+      "Bweramana": ["Bweramana", "Rukara", "Rwempasha", "Tumba"],
+      "Kinihira": ["Kinihira", "Rukara", "Rwempasha", "Tumba"]
+    },
+    "Rusizi": {
+      "Bugesera": ["Bugesera", "Rukara", "Rwempasha", "Tumba"],
+      "Kibeho": ["Kibeho", "Rukara", "Rwempasha", "Tumba"]
+    }
+  }
+}
